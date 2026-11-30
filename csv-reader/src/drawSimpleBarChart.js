@@ -49,6 +49,7 @@ function drawSimpleBarChart(data) {
   // TODO: Nuvue - About Page - Insert placeholder iamge
   // TODO: Nuvue - Additional legal pages
   // TODO: Nuvue - SEO - sitemap (additional pages)
+  // TODO: Nuvue - Temp blackout
 
   // TODO: Nuvue - Admin Talent List - Sort (Paused)
   // TODO: Nuvue - Admin Talent List - Thumbnail Media (Paused)
