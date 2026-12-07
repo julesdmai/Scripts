@@ -33,7 +33,7 @@ function drawSimpleBarChart(data) {
   // TODO: Modify data set for stacked bar chart
   // TODO: Animation - Regular to stacked bar chart
 
-  // TODO: Cglass - Splash
+  // TODO: Cglass - Splash page multi-panel update
   // TODO: Cglass - About Page Migration
   // TODO: Cglass - Groups Page Migration
 
