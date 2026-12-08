@@ -1,3 +1,9 @@
+// TIME MUST BE IN 24-H FORMAT -> 2:00pm = 14:00
+const start = '11:36'
+const end = '14:42';
+const startXP = 240300;
+const endXP = 793900
+
 function xpPerHour(timeStart, timeEnd, xpStart, xpEnd) {
   const minutesElapsed = (start, end) => {
     const [startHours, startMins] = start.split(':').map(Number);
@@ -10,12 +16,14 @@ function xpPerHour(timeStart, timeEnd, xpStart, xpEnd) {
 
   const minutes = minutesElapsed(timeStart, timeEnd);
   console.log('minutes elapsed: ', minutes);
+
+  const xpGained = xpEnd - xpStart;
+  console.log('xp gained: ', xpGained.toLocaleString('en-US'));
+
   const xpPerMin = (xpEnd - xpStart) / minutes;
-  const xpPerHour = xpPerMin * 60;
+  const xpPerHour = Math.round(xpPerMin * 60);
   const formatted = xpPerHour.toLocaleString('en-US');
   return `${formatted} xp per hour`
 }
 
-const start = '10:30'
-const end = '11:45';
-console.log(xpPerHour(start, end, 0, 100000));
+console.log(xpPerHour(start, end, startXP, endXP));
