@@ -38,7 +38,7 @@ function drawSimpleBarChart(data) {
   // TODO: Cglass - Groups Page Migration
 
   // TODO: Cglass - Home Page - Shift Details saving locally Before Clock-In
-  // TODO: Cglass - Home Page - Full Screen
+  // TODO: Cglass - Home Page - Full Screen (wallpaper)
   
   // TODO: Cglass - History Page - Create Shift
 
