@@ -1,8 +1,9 @@
 // TIME MUST BE IN 24-H FORMAT -> 2:00pm = 14:00
-const start = "14:42";
-const end = "17:13";
-const startXP = 138700;
-const endXP = 608100;
+const start = "11:13";
+const startXP = 134300;
+
+const end = "16:37";
+const endXP = 776600;
 
 function xpPerHour(timeStart, timeEnd, xpStart, xpEnd) {
   const minutesElapsed = (start, end) => {
